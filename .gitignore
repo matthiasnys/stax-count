@@ -1,0 +1,19 @@
+# secrets — never commit your API key
+.openrouter_key
+.env
+
+# generated output
+report.html
+detections.json
+overlays/
+debug/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+# Only one third-party dependency — everything else is the Python standard library.
+Pillow>=9.0
